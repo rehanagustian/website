@@ -1,0 +1,165 @@
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#deb2e7,#241b23,#1e1218);
+    color:white;
+}
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    backdrop-filter:blur(10px);
+    background:rgba(0,0,0,0.2);
+}
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:30px;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+nav a:hover{
+    color:#f838d8;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:90px;
+    letter-spacing:5px;
+}
+
+.hero h2{
+    color:#ef8ed2;
+    margin:15px 0;
+}
+
+.hero p{
+    max-width:600px;
+    margin:auto;
+}
+
+.buttons{
+    margin-top:30px;
+}
+
+.btn,
+.btn-outline{
+    text-decoration:none;
+    padding:12px 25px;
+    border-radius:30px;
+    margin:10px;
+    display:inline-block;
+}
+
+.btn{
+    background:#f0eaef;
+    color:black;
+}
+
+.btn-outline{
+    border:2px solid #ee73cf;
+    color:white;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.title{
+    text-align:center;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+.about-box,
+.contact-box{
+    background:rgba(255,255,255,0.08);
+    padding:30px;
+    border-radius:20px;
+    text-align:center;
+}
+
+.projects{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:rgba(255,255,255,0.08); 
+    padding:30px; 
+    border-radius:20px; 
+    transition:.3s; 
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#e43b9e;
+    margin-bottom:15px;
+}
+
+footer{
+    text-align:center;
+    padding:25px;
+    background:rgba(0,0,0,0.2);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:55px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:15px;
+}
+}
+.card-link{
+    text-decoration:none;
+    color:white;
+    display:block;
+}
